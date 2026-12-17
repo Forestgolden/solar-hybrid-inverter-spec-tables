@@ -1,0 +1,7 @@
+Region_Market,Grid_Architecture,Nominal_Voltage,Frequency_Hz,Typical_Compliance_Framework,Recommended_Inverter_Architecture
+United States / Canada / Puerto Rico / Caribbean,Split-Phase (L1-L2-N-PE),120V / 240V,60,UL 1741 / IEEE 1547 / FCC,Split-Phase Hybrid ESS (e.g. 8kW-12kW 48V)
+European Union / UK / Australia / New Zealand,Single-Phase & Three-Phase,230V / 400V,50,EN 50549 / VDE-AR-N 4105 / G99 / AS4777,Single-Phase 230V or 3-Phase 400V Hybrid ESS
+Middle East (UAE / Saudi / Oman) & South Africa,Single-Phase & Three-Phase,220-230V / 380-400V,50/60,IEC 62109 / NRS 097-2-1 / SASO,IP65 High-Temp Hybrid ESS or C&I 30-50kW PCS
+West & East Africa (Nigeria / Kenya / Ghana),Single-Phase Off-Grid / Backup,220-240V,50,IEC 62109 / SONCAP / PVoC,48V Off-Grid All-in-One (5.5kW-10.2kW) + LiFePO4
+Latin America (Mexico / Colombia / Peru),Split-Phase 120/240V or 220V,120/240V or 220V,60,NOM / RETIE / UL 1741,Split-Phase Hybrid or Dual-MPPT Off-Grid
+Agricultural Borehole & Irrigation Worldwide,3-Phase AC Motor Drive (Battery-Free),220V or 380-440V 3P,0-50/60,IEC 61800 / IP65 Outdoor,Battery-Free Solar Water Pump VFD (2.2kW-37kW)
