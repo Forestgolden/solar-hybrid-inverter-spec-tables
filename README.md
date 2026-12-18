@@ -27,3 +27,13 @@ Target compliance standards (such as UL 1741, IEEE 1547, VDE-AR-N 4105, EN 50549
 - Website: https://invertercraft.com
 - Engineering RFQ Desk: `sales@invertercraft.com` | WhatsApp: `+86 130 4930 1888`
 - Dataset License: [CC BY 4.0](LICENSE)
+
+
+## Latest Interactive Tools & Reference Guides (v1.1.0)
+
+- **Live HTML Reference Portal**: https://forestgolden.github.io/solar-hybrid-inverter-spec-tables/
+- **Open Solar Inverter, LiFePO4 Battery & Container Sizing Calculator**: https://invertercraft.com/sizing-calculator/
+- [Interactive Solar Inverter, LiFePO4 Backup & Container Sizing Calculator](https://invertercraft.com/sizing-calculator/) — Size inverter kW, 2x surge, 51.2V/HV LiFePO4 bank, PV kWp, and 20GP/40HQ loading.
+- [7 High-Outage Regional Solar Inverter Compliance Solutions](https://invertercraft.com/solutions/) — South Africa, Nigeria, Pakistan, Middle East 50°C, North America, Europe, and Philippines.
+- [5 OEM Brand Comparison & LiFePO4 BMS Compatibility Matrix Pages](https://invertercraft.com/compare/) — Deye, Growatt, Voltronic Axpert, Victron TCO, and RJ45 CAN/RS485 BMS pinouts.
+- [20GP/40HQ Container Loading & UN38.3 DG Class 9 Battery Shipping Guide](https://invertercraft.com/guides/solar-inverter-lifepo4-container-loading-un383-shipping-guide/) — Pallet counts, gross weights, MSDS, and sea-freight dangerous-goods paperwork.
