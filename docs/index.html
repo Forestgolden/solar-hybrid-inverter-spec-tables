@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OEM Solar Hybrid & Off-Grid Inverter Specs, LiFePO4 BMS Pinouts & Grid Compliance</title>
+  <meta name="description" content="Open B2B solar power electronics reference covering 120/240V split-phase, 230V/50Hz, and 400V 3-phase hybrid inverters, NRS 097 / UL 1741 / EN 50549 regional outage kits, LiFePO4 BMS RJ45 pinouts, and 20GP/40HQ container loading." />
+  <style>
+    :root { --bg:#0b1120; --card:#111827; --border:#1f2937; --text:#f3f4f6; --muted:#9ca3af; --accent:#10b981; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    .wrap { max-width:980px; margin:0 auto; padding:36px 20px 64px; }
+    .badge { display:inline-block; padding:4px 10px; border-radius:999px; font-size:12px; font-weight:700; background:rgba(255,255,255,.08); color:var(--accent); }
+    h1 { font-size:32px; line-height:1.25; margin:14px 0 10px; }
+    h2 { font-size:20px; margin:30px 0 12px; border-left:3px solid var(--accent); padding-left:10px; }
+    p, li { color:#d1d5db; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px 22px; margin:18px 0; }
+    .cta { display:inline-block; margin-top:10px; margin-right:10px; padding:10px 18px; border-radius:10px; background:var(--accent); color:#0b1120; font-weight:700; }
+    .cta-sec { background:transparent; border:1px solid var(--accent); color:var(--accent); }
+    .tbl-wrap { overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { padding:10px 12px; border-bottom:1px solid var(--border); text-align:left; }
+    th { color:#9ca3af; font-weight:600; background:rgba(255,255,255,.03); }
+    footer { margin-top:42px; padding-top:18px; border-top:1px solid var(--border); font-size:13px; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">Open Engineering Reference · v1.1.0 (2026-12-19)</span>
+    <h1>OEM Solar Inverter Sizing, Regional Grid Standards & LiFePO4 BMS CAN/RS485 Reference</h1>
+    <p>Factory-direct engineering dataset for solar EPC installers, regional ESS distributors, and OEM/ODM private-label brands — spanning regional grid compliance (South Africa, Nigeria, Pakistan, Middle East, North America, Europe, Southeast Asia), brand architecture comparisons, and verified BMS communication pinouts.</p>
+    <div>
+      <a class="cta" href="https://invertercraft.com/sizing-calculator/" rel="noopener">Open Solar Inverter, LiFePO4 Battery & Container Sizing Calculator →</a>
+      <a class="cta cta-sec" href="https://invertercraft.com/" rel="noopener">Visit InverterCraft Official Site</a>
+      <a class="cta cta-sec" href="https://github.com/Forestgolden/solar-hybrid-inverter-spec-tables" rel="noopener">Download CSV on GitHub</a>
+    </div>
+
+    <div class="card">
+      <h2>Quick Engineering Reference Table</h2>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>Target Market / Topic</th><th>Grid / Voltage Spec</th><th>Compliance / Protocol</th><th>Full Engineering Page</th></tr></thead>
+          <tbody>
+            <tr><td><strong>South Africa Load-Shedding ESS</strong></td><td>230V / 50Hz · 5–15 kW Hybrid</td><td>NRS 097-2-1 Grid Certified</td><td><a href="https://invertercraft.com/solutions/south-africa-load-shedding-hybrid-inverter-ess/" rel="noopener">South Africa ESS Guide →</a></td></tr>
+<tr><td><strong>Nigeria Diesel-Gen Replacement</strong></td><td>230V / 50Hz · 2× Surge + ATS</td><td>Generator Dry-Contact Control</td><td><a href="https://invertercraft.com/solutions/nigeria-diesel-generator-replacement-solar-inverter/" rel="noopener">Nigeria Solar Guide →</a></td></tr>
+<tr><td><strong>North America Split-Phase</strong></td><td>120/240V / 60Hz · 6–12 kW</td><td>UL 1741 / IEEE 1547 Ready</td><td><a href="https://invertercraft.com/solutions/north-america-split-phase-120-240v-60hz-inverter/" rel="noopener">US Split-Phase Guide →</a></td></tr>
+<tr><td><strong>Europe 3-Phase HV Hybrid</strong></td><td>400V / 50Hz · Unbalanced Output</td><td>VDE-AR-N 4105 / EN 50549</td><td><a href="https://invertercraft.com/solutions/europe-three-phase-high-voltage-hybrid-ess/" rel="noopener">EU 3-Phase ESS Guide →</a></td></tr>
+<tr><td><strong>LiFePO4 BMS Protocol Matrix</strong></td><td>CAN 500 kbps / RS485 9600 bps</td><td>Pylontech, BYD, Seplos, Pace, JK</td><td><a href="https://invertercraft.com/compare/lifepo4-bms-can-rs485-compatibility-matrix/" rel="noopener">BMS Pinout Matrix →</a></td></tr>
+<tr><td><strong>Deye / Growatt / Voltronic OEM</strong></td><td>5–50 kW Hybrid & Off-Grid</td><td>Low-MOQ Private Label + App</td><td><a href="https://invertercraft.com/compare/deye-hybrid-inverter-oem-factory-alternative/" rel="noopener">OEM Spec Comparison →</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Engineering Tools, Guides &amp; Cross-Reference Links</h2>
+      <ul>
+        <li><a href="https://invertercraft.com/sizing-calculator/" rel="noopener"><strong>Interactive Solar Inverter, LiFePO4 Backup & Container Sizing Calculator</strong></a> — Size inverter kW, 2x surge, 51.2V/HV LiFePO4 bank, PV kWp, and 20GP/40HQ loading.</li>
+<li><a href="https://invertercraft.com/solutions/" rel="noopener"><strong>7 High-Outage Regional Solar Inverter Compliance Solutions</strong></a> — South Africa, Nigeria, Pakistan, Middle East 50°C, North America, Europe, and Philippines.</li>
+<li><a href="https://invertercraft.com/compare/" rel="noopener"><strong>5 OEM Brand Comparison & LiFePO4 BMS Compatibility Matrix Pages</strong></a> — Deye, Growatt, Voltronic Axpert, Victron TCO, and RJ45 CAN/RS485 BMS pinouts.</li>
+<li><a href="https://invertercraft.com/guides/solar-inverter-lifepo4-container-loading-un383-shipping-guide/" rel="noopener"><strong>20GP/40HQ Container Loading & UN38.3 DG Class 9 Battery Shipping Guide</strong></a> — Pallet counts, gross weights, MSDS, and sea-freight dangerous-goods paperwork.</li>
+      </ul>
+    </div>
+
+    <footer>
+      Maintained by <a href="https://invertercraft.com/" rel="noopener">InverterCraft</a> · Open CSV datasets licensed under CC BY 4.0 · Technical desk: <a href="mailto:sales@invertercraft.com">sales@invertercraft.com</a>
+    </footer>
+  </div>
+</body>
+</html>
